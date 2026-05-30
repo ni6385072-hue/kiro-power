@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movie Detail – Pahe.in</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo" id="site-logo">Pahe<span>.in</span></a>
+      <div class="header-search">
+        <input type="text" id="search-input" placeholder="Search movies, genres…" autocomplete="off" />
+        <button id="search-btn">🔍 Search</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav>
+    <div id="main-nav"></div>
+  </nav>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="page-wrap">
+
+    <!-- Movie Detail (rendered by movies.js) -->
+    <section>
+      <div id="movie-detail">
+        <p class="no-results">Loading…</p>
+      </div>
+    </section>
+
+    <!-- Sidebar -->
+    <aside id="sidebar"></aside>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p id="footer-text"></p>
+    <p style="margin-top:6px;">
+      <a href="index.html">Home</a> &nbsp;|&nbsp;
+      <a href="index.html#movies">Movies</a> &nbsp;|&nbsp;
+      <a href="how-to-download.html">How to Download</a>
+    </p>
+  </footer>
+
+  <script src="movies.js"></script>
+</body>
+</html>
